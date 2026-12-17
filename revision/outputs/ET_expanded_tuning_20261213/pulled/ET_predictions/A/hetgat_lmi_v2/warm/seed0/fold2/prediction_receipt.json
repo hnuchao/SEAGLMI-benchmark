@@ -1,0 +1,72 @@
+{
+  "all_inner_locked_gate_sha256": "bdbe0a974244ab107ac01b2156a4240877c27ea9db44303c157715984e79a7f6",
+  "cell": null,
+  "checkpoint_sha256": "85c927215fef50fc986abe8148757c2eee6e169ce8c0e61074930df3bd7ae83c",
+  "files": {
+    "test_10x.tsv": {
+      "prediction_sha256": "239536b263b5beeb1d59b6e4f58217fe018da67bac043aa8d23a1b9dc4543184",
+      "query_sha256": "8290c05fc419245ae6999bd5b4576ae08103bd747dcc90cd6b54542b011b7c77",
+      "rows": 2376,
+      "score_dtype": "float32"
+    },
+    "test_1x.tsv": {
+      "prediction_sha256": "01b998a7988ddd9b6c11043dcbf6f1f2f4328e8542a2212eb3560394d002f9b2",
+      "query_sha256": "7a5a29c92a42578eb92cb9ea0c6332d6719ee23f8123cd48a9cfd9d6b41e26e6",
+      "rows": 432,
+      "score_dtype": "float32"
+    }
+  },
+  "method": "hetgat_lmi_v2",
+  "outer_truth_read": false,
+  "phase": "A",
+  "predictor_sha256": "9877c9cd55c5aeb97a3c34f951c75a15cb12ec16d997a627158d58db895da501",
+  "selected_receipt_sha256": "4f56de47a5c5a4592d5da1c8b2cdb656f771c720a08ff4ec1ba8a56c109ff4f7",
+  "status": "selected_checkpoint_ID_only_predictions_complete",
+  "training_boundary": {
+    "data_reads": [
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_lncRNA.fa",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_lncRNA.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_miRNA.fa",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_miRNA.tsv",
+      "/home/houchao/bib_et/lmi_data/results/features/hetgat2_lnc.npz",
+      "/home/houchao/bib_et/lmi_data/results/features/hetgat2_mi.npz",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_all_inner_locked_gate.json",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/hetgat_lmi_v2/warm/seed0/fold2/candidates/lr4_wd1/checkpoint.pt",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/hetgat_lmi_v2/warm/seed0/fold2/candidates/lr4_wd1/val.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/hetgat_lmi_v2/warm/seed0/fold2/selected.json",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/ET_predictions/A/hetgat_lmi_v2/warm/seed0/fold2/test_10x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/ET_predictions/A/hetgat_lmi_v2/warm/seed0/fold2/test_1x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/warm/seed0/fold2/outer_quarantine.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/warm/seed0/fold2/pending_quarantine.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/warm/seed0/fold2/train.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/warm/seed0/fold2/val.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/warm/seed0/fold2/visible_known_base.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_queries/warm/seed0/fold2/test_10x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_queries/warm/seed0/fold2/test_1x.tsv"
+    ],
+    "denied_read_count": 3,
+    "denied_reads": [
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_truth/boundary_probe.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/warm/seed0/fold0/test_1x.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/pairs_all.tsv"
+    ],
+    "input_hashes": {
+      "inner_quarantine.tsv": "e76873d84c0c73d04886ab89d6a57b29418db3653b052ec7f8cddaffd1fbf6c5",
+      "outer_quarantine.tsv": "0ccf060b4e27edf43be220f4ca66ed98c0e9746b7cdd374e4d1e3fefe8a6762d",
+      "pending_quarantine.tsv": "bd022454a916bf57a177a09df05be16ae97c83ea45d95e85100d628d7708958c",
+      "receipt.json": "5e3a16e715089a2a6e3480dd82c7c00e8ee4522bf9bdaf5921c0b41e7dcb311b",
+      "train.tsv": "5e741dc64ef446ec588a026369338d7e36000869c8fb8fdde60cbe390edf64c8",
+      "val.tsv": "d54a226ec88aa04d4c71dd163270f8b82a24fadf711b5f161b73054d8c30cd11",
+      "visible_known_all.tsv": "344414c3e5227fb93692cbee9f144cdd546b375c0fdf01b0fe3326fba1d8daa3",
+      "visible_known_base.tsv": "a98bfc10597f63fba618d06e0a0c02f6dacf1edc190aba393da87203094cacf5"
+    },
+    "plan_sha256": "f316f46840fc4408bf62654ec05271285a136aed9ea7261846d1fd5065dab50a",
+    "pool_gate_sha256": "48061d18934e931a7315ba27fcd01418cdec8942f6c46a5820887fed4bb45c54",
+    "runtime_sha256": "7806cfefdc9117b6d202f5810bc6fd7ff1507c99105d88b6546574523a5faf73",
+    "training_boundary_probe_passed": true,
+    "unit": "warm/seed0/fold2"
+  },
+  "unit": "warm/seed0/fold2",
+  "validation_dtype": "float32",
+  "validation_prediction_sha256": "043ed22629d107ce0f99a53ca629972c1bbf401a0dcd8e1d4584ac775a9a10f6"
+}

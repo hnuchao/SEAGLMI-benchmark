@@ -1,0 +1,72 @@
+{
+  "all_inner_locked_gate_sha256": "bdbe0a974244ab107ac01b2156a4240877c27ea9db44303c157715984e79a7f6",
+  "cell": null,
+  "checkpoint_sha256": "c25298847c63ec7e7d353b4e78e320e6682ebe63692c367894180f1d861867e9",
+  "files": {
+    "test_10x.tsv": {
+      "prediction_sha256": "40052cffee8d2754c2b2e1e11b3397ed2a442b19801932ea9ef14a2fbc31f537",
+      "query_sha256": "73b43de420965b29987222b0612184dceb010a59b18ece9932ce97b2a2832ab0",
+      "rows": 3201,
+      "score_dtype": "float32"
+    },
+    "test_1x.tsv": {
+      "prediction_sha256": "b613ac3e222d5e4068d3bf955d151b45bcb3f555bf1af9097d05ca4cdfa2b2d6",
+      "query_sha256": "c0e67279758d18450bb917f112a28aab60e2026fef80e3519b3068105a7efc52",
+      "rows": 582,
+      "score_dtype": "float32"
+    }
+  },
+  "method": "hetgat_lmi_v2",
+  "outer_truth_read": false,
+  "phase": "A",
+  "predictor_sha256": "9877c9cd55c5aeb97a3c34f951c75a15cb12ec16d997a627158d58db895da501",
+  "selected_receipt_sha256": "b9fada73cecf0d254cb902d3aa0c5dd0711f41d68f3bdb50c0d0ba3e2e60bc48",
+  "status": "selected_checkpoint_ID_only_predictions_complete",
+  "training_boundary": {
+    "data_reads": [
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_lncRNA.fa",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_lncRNA.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_miRNA.fa",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_miRNA.tsv",
+      "/home/houchao/bib_et/lmi_data/results/features/hetgat2_lnc.npz",
+      "/home/houchao/bib_et/lmi_data/results/features/hetgat2_mi.npz",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_all_inner_locked_gate.json",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/hetgat_lmi_v2/blind_miRNA/seed0/fold1/candidates/lr3_wd0/checkpoint.pt",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/hetgat_lmi_v2/blind_miRNA/seed0/fold1/candidates/lr3_wd0/val.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/hetgat_lmi_v2/blind_miRNA/seed0/fold1/selected.json",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/ET_predictions/A/hetgat_lmi_v2/blind_miRNA/seed0/fold1/test_10x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/ET_predictions/A/hetgat_lmi_v2/blind_miRNA/seed0/fold1/test_1x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_miRNA/seed0/fold1/outer_quarantine.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_miRNA/seed0/fold1/pending_quarantine.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_miRNA/seed0/fold1/train.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_miRNA/seed0/fold1/val.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_miRNA/seed0/fold1/visible_known_base.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_queries/blind_miRNA/seed0/fold1/test_10x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_queries/blind_miRNA/seed0/fold1/test_1x.tsv"
+    ],
+    "denied_read_count": 3,
+    "denied_reads": [
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_truth/boundary_probe.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/warm/seed0/fold0/test_1x.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/pairs_all.tsv"
+    ],
+    "input_hashes": {
+      "inner_quarantine.tsv": "b3a121e1dfaeb5024c232aedcd0148b50ebf4e6db7afea95bad6dde1346ae71c",
+      "outer_quarantine.tsv": "5d397f1bed6bf88867676f24dd3145fb121ca36d383bc4194c022a7498d0069c",
+      "pending_quarantine.tsv": "bd022454a916bf57a177a09df05be16ae97c83ea45d95e85100d628d7708958c",
+      "receipt.json": "05b9fe66b53f0345985f17c063c259c70a7f55898fb04d3686c2bd60fa4ebda9",
+      "train.tsv": "86a4592280cbe380b940ab6ebc9e59107140002fbdb9d0d2e04ca32bf1e20793",
+      "val.tsv": "f9ad75891336f9840e01b665f3ae962f4cf904b1c04ed733badf6033f81b9cb4",
+      "visible_known_all.tsv": "73ee067b94b74a76291289c64408eafde8362577f28c00d01f2956c953d67a06",
+      "visible_known_base.tsv": "be975756135152c60431706d0509d0f7285b9b94d2d33f1b2b7d608cceda64c9"
+    },
+    "plan_sha256": "f316f46840fc4408bf62654ec05271285a136aed9ea7261846d1fd5065dab50a",
+    "pool_gate_sha256": "48061d18934e931a7315ba27fcd01418cdec8942f6c46a5820887fed4bb45c54",
+    "runtime_sha256": "7806cfefdc9117b6d202f5810bc6fd7ff1507c99105d88b6546574523a5faf73",
+    "training_boundary_probe_passed": true,
+    "unit": "blind_miRNA/seed0/fold1"
+  },
+  "unit": "blind_miRNA/seed0/fold1",
+  "validation_dtype": "float32",
+  "validation_prediction_sha256": "bfa8b7d3c672832de8e3c5fb59ba4bab962cc7dacaa21dfaec16fd2321171805"
+}

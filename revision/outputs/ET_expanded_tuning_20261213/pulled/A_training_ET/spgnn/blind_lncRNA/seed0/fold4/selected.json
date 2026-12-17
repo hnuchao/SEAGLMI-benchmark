@@ -1,0 +1,11 @@
+{
+  "candidate_id": "lr3_wd0",
+  "candidate_receipt_sha256": "93c6b552cbaa12c9c829c553b87f19018ac260f4854780786f400c290faad17f",
+  "checkpoint_sha256": "f3909e97743374319be785be41c95b1770812dc10caf7c29341ab3916bdf092c",
+  "method": "spgnn",
+  "plan_sha256": "f316f46840fc4408bf62654ec05271285a136aed9ea7261846d1fd5065dab50a",
+  "pool_gate_sha256": "48061d18934e931a7315ba27fcd01418cdec8942f6c46a5820887fed4bb45c54",
+  "selection_basis": "only this unit inner-validation AUROC; frozen tie rule",
+  "status": "inner_selection_locked_no_outer_scores",
+  "unit": "blind_lncRNA/seed0/fold4"
+}

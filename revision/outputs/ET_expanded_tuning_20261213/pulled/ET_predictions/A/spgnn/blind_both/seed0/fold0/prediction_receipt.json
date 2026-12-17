@@ -1,0 +1,71 @@
+{
+  "all_inner_locked_gate_sha256": "bdbe0a974244ab107ac01b2156a4240877c27ea9db44303c157715984e79a7f6",
+  "cell": null,
+  "checkpoint_sha256": "9abc0aa1f8e412d8d33abd3e20a99bc60c4de628706db2ce4539e166de700923",
+  "files": {
+    "test_10x.tsv": {
+      "prediction_sha256": "bbf3b2ef31df15c5ae82611c5169c30eaad559edbc61a779e1461b2d7cd74ac5",
+      "query_sha256": "5209c7524efda0ce821793375fbb8285dda3456c66926cc7ef5d23264b29344f",
+      "rows": 586,
+      "score_dtype": "float32"
+    },
+    "test_1x.tsv": {
+      "prediction_sha256": "ff92d5d144e941e2059912d82435fb618655db7bfcab7345ee4849cd7a4f1182",
+      "query_sha256": "f86b9db0000b6fac7354b78e909924f167fb19adbded133493d3e1e1ef0d9ec0",
+      "rows": 110,
+      "score_dtype": "float32"
+    }
+  },
+  "method": "spgnn",
+  "outer_truth_read": false,
+  "phase": "A",
+  "predictor_sha256": "9877c9cd55c5aeb97a3c34f951c75a15cb12ec16d997a627158d58db895da501",
+  "selected_receipt_sha256": "fb8c4109711f72243f6d4ac6090a6b3b2a4e7cf5d45c20ad588243a01050d2c6",
+  "status": "selected_checkpoint_ID_only_predictions_complete",
+  "training_boundary": {
+    "data_reads": [
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_lncRNA.fa",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_lncRNA.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_miRNA.fa",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/nodes_miRNA.tsv",
+      "/home/houchao/bib_et/lmi_data/results/features/spgnn_doc2vec.npz",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_all_inner_locked_gate.json",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/spgnn/blind_both/seed0/fold0/candidates/lr3_wd2/checkpoint.pt",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/spgnn/blind_both/seed0/fold0/candidates/lr3_wd2/val.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/A_training_ET/spgnn/blind_both/seed0/fold0/selected.json",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/ET_predictions/A/spgnn/blind_both/seed0/fold0/test_10x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/ET_predictions/A/spgnn/blind_both/seed0/fold0/test_1x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_both/seed0/fold0/outer_quarantine.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_both/seed0/fold0/pending_quarantine.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_both/seed0/fold0/train.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_both/seed0/fold0/val.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/anchor_inputs/blind_both/seed0/fold0/visible_known_base.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_queries/blind_both/seed0/fold0/test_10x.tsv",
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_queries/blind_both/seed0/fold0/test_1x.tsv"
+    ],
+    "denied_read_count": 3,
+    "denied_reads": [
+      "/home/houchao/bib_et/lmi_data/results/repair_screened_20261024/evaluation_truth/boundary_probe.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/benchmark_lt/warm/seed0/fold0/test_1x.tsv",
+      "/home/houchao/bib_et/lmi_data/processed/pairs_all.tsv"
+    ],
+    "input_hashes": {
+      "inner_quarantine.tsv": "777aedd224933540564a7f31dfa211ce0b9836d9410d17dc3667905f03646919",
+      "outer_quarantine.tsv": "0f2f43531d035398a1812025967b91bd6064ab66610549200dd99f4444d83325",
+      "pending_quarantine.tsv": "bd022454a916bf57a177a09df05be16ae97c83ea45d95e85100d628d7708958c",
+      "receipt.json": "60f0357b73434e099ae8fc36056c9093e228ae5ffe1887765a5b9f4dcc326d23",
+      "train.tsv": "c7e6ae4111ea6068a2edd19e87e07aeb00ca63d631e03f3dea24da9241dd83f2",
+      "val.tsv": "af64c2a9b0412946d4366cd518f3f74e5248bd602e42b6f9a30ebdcb5497ed80",
+      "visible_known_all.tsv": "463ed1cfd0b5187031316d2ffa3279757e742c7e094fa73d6c6cb6bf1edbbee9",
+      "visible_known_base.tsv": "160523ab66ff2fd433133f52b67081ca1709dd5e4b2cbb9efb8ee3fda1911e6c"
+    },
+    "plan_sha256": "f316f46840fc4408bf62654ec05271285a136aed9ea7261846d1fd5065dab50a",
+    "pool_gate_sha256": "48061d18934e931a7315ba27fcd01418cdec8942f6c46a5820887fed4bb45c54",
+    "runtime_sha256": "7806cfefdc9117b6d202f5810bc6fd7ff1507c99105d88b6546574523a5faf73",
+    "training_boundary_probe_passed": true,
+    "unit": "blind_both/seed0/fold0"
+  },
+  "unit": "blind_both/seed0/fold0",
+  "validation_dtype": "float32",
+  "validation_prediction_sha256": "7eec0eb814cfa20c1a2932842e989cb6181e0bebbf13a8910fb1a3a59d8c10ae"
+}

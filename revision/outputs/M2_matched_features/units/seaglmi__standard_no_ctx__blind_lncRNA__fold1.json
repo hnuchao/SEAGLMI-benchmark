@@ -1,0 +1,38 @@
+[
+  {
+    "method": "seaglmi",
+    "condition": "standard_no_ctx",
+    "protocol": "standard",
+    "use_context": false,
+    "setting": "blind_lncRNA",
+    "fold": 1,
+    "ratio": 1,
+    "best_val_auc": 0.7601314924391847,
+    "epochs_or_iter": 26,
+    "seconds": 70.54,
+    "AUROC": 0.74181158420779,
+    "AP": 0.7628254768359628,
+    "MCC": 0.36398547581335394,
+    "precision": 0.7941176470588235,
+    "recall": 0.43973941368078173,
+    "F1": 0.5660377358490566
+  },
+  {
+    "method": "seaglmi",
+    "condition": "standard_no_ctx",
+    "protocol": "standard",
+    "use_context": false,
+    "setting": "blind_lncRNA",
+    "fold": 1,
+    "ratio": 10,
+    "best_val_auc": 0.7601314924391847,
+    "epochs_or_iter": 26,
+    "seconds": 70.98,
+    "AUROC": 0.7272904752305064,
+    "AP": 0.3339783892420775,
+    "MCC": 0.26800623192926976,
+    "precision": 0.2795031055900621,
+    "recall": 0.43973941368078173,
+    "F1": 0.34177215189873417
+  }
+]

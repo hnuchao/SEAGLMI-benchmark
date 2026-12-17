@@ -1,0 +1,8 @@
+{
+ "units_evaluated": 60,
+ "complete_12_method_setting_cells": true,
+ "max_delta_AUROC_1to1": 0.01631104238234632,
+ "max_AUROC_ET_1to1": 0.5410122185994652,
+ "cells_violating_rule": [],
+ "verdict": "SUPPORTS_MANUSCRIPT"
+}

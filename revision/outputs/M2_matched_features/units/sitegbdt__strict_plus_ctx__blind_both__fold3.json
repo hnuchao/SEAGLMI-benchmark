@@ -1,0 +1,38 @@
+[
+  {
+    "method": "sitegbdt",
+    "condition": "strict_plus_ctx",
+    "protocol": "strict",
+    "use_context": true,
+    "setting": "blind_both",
+    "fold": 3,
+    "ratio": 1,
+    "best_val_auc": 0.6608807776234874,
+    "epochs_or_iter": 4,
+    "seconds": 3.19,
+    "AUROC": 0.6085205078125,
+    "AP": 0.6294548490922551,
+    "MCC": 0.24326681639992054,
+    "precision": 0.6944444444444444,
+    "recall": 0.390625,
+    "F1": 0.5
+  },
+  {
+    "method": "sitegbdt",
+    "condition": "strict_plus_ctx",
+    "protocol": "strict",
+    "use_context": true,
+    "setting": "blind_both",
+    "fold": 3,
+    "ratio": 10,
+    "best_val_auc": 0.6608807776234874,
+    "epochs_or_iter": 4,
+    "seconds": 3.23,
+    "AUROC": 0.589451194398682,
+    "AP": 0.15875636647501584,
+    "MCC": 0.11183679702972167,
+    "precision": 0.15337423312883436,
+    "recall": 0.390625,
+    "F1": 0.22026431718061673
+  }
+]

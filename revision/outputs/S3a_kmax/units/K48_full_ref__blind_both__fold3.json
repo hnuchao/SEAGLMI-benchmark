@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "K48_full_ref",
+    "setting": "blind_both",
+    "fold": 3,
+    "ratio": 1,
+    "best_val_auc": 0.6790319381075184,
+    "epochs_run": 27,
+    "n_params": 185258,
+    "seconds": 22.05,
+    "AUROC": 0.630126953125,
+    "AP": 0.680849056195176,
+    "MCC": 0.22269966704152222,
+    "precision": 0.6346153846153846,
+    "recall": 0.515625,
+    "F1": 0.5689655172413793
+  },
+  {
+    "variant": "K48_full_ref",
+    "setting": "blind_both",
+    "fold": 3,
+    "ratio": 10,
+    "best_val_auc": 0.6790319381075184,
+    "epochs_run": 27,
+    "n_params": 185258,
+    "seconds": 22.15,
+    "AUROC": 0.608860172981878,
+    "AP": 0.1845493757002474,
+    "MCC": 0.11939733266110872,
+    "precision": 0.14410480349344978,
+    "recall": 0.515625,
+    "F1": 0.22525597269624573
+  }
+]

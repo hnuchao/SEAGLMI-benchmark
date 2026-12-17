@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "no_biophys",
+    "setting": "blind_lncRNA",
+    "fold": 0,
+    "ratio": 1,
+    "best_val_auc": 0.6450437317784257,
+    "epochs_run": 31,
+    "n_params": 185258,
+    "seconds": 257.7,
+    "AUROC": 0.6826444444444445,
+    "AP": 0.7015740928688254,
+    "MCC": 0.2737928390966967,
+    "precision": 0.6724137931034483,
+    "recall": 0.52,
+    "F1": 0.5864661654135338
+  },
+  {
+    "variant": "no_biophys",
+    "setting": "blind_lncRNA",
+    "fold": 0,
+    "ratio": 10,
+    "best_val_auc": 0.6450437317784257,
+    "epochs_run": 31,
+    "n_params": 185258,
+    "seconds": 260.01,
+    "AUROC": 0.6486511418607268,
+    "AP": 0.17306926957842717,
+    "MCC": 0.14411278492489946,
+    "precision": 0.1539980256663376,
+    "recall": 0.52,
+    "F1": 0.2376237623762376
+  }
+]

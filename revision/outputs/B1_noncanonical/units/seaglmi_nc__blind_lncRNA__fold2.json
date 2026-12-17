@@ -1,0 +1,28 @@
+[
+  {
+    "method": "seaglmi_nc",
+    "setting": "blind_lncRNA",
+    "fold": 2,
+    "ratio": 1,
+    "best_val_auc": 0.6842176649305555,
+    "epochs": 33,
+    "seconds": 72.55,
+    "AUROC": 0.6780733301171001,
+    "AP": 0.6858438983191456,
+    "MCC": 0.2653724462171376,
+    "F1": 0.621160409556314
+  },
+  {
+    "method": "seaglmi_nc",
+    "setting": "blind_lncRNA",
+    "fold": 2,
+    "ratio": 10,
+    "best_val_auc": 0.6842176649305555,
+    "epochs": 33,
+    "seconds": 73.41,
+    "AUROC": 0.6839856370027191,
+    "AP": 0.20211090240753615,
+    "MCC": 0.20691410595052165,
+    "F1": 0.28751974723538704
+  }
+]

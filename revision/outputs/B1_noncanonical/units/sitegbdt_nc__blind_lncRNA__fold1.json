@@ -1,0 +1,28 @@
+[
+  {
+    "method": "sitegbdt_nc",
+    "setting": "blind_lncRNA",
+    "fold": 1,
+    "ratio": 1,
+    "best_val_auc": 0.6451282051282051,
+    "epochs": 112,
+    "seconds": 3.47,
+    "AUROC": 0.6486116563570966,
+    "AP": 0.6441507127184627,
+    "MCC": 0.3122268907377572,
+    "F1": 0.564
+  },
+  {
+    "method": "sitegbdt_nc",
+    "setting": "blind_lncRNA",
+    "fold": 1,
+    "ratio": 10,
+    "best_val_auc": 0.6451282051282051,
+    "epochs": 112,
+    "seconds": 3.59,
+    "AUROC": 0.6524360303957447,
+    "AP": 0.18672201998936078,
+    "MCC": 0.23702170130579311,
+    "F1": 0.319365798414496
+  }
+]

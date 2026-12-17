@@ -1,0 +1,11 @@
+{
+  "candidate_id": "lr3_wd3",
+  "candidate_receipt_sha256": "ac2a33ef01bbac9b1532bade465cf8219c64ff17c91475b446bb80e4cc244ded",
+  "checkpoint_sha256": "30a93eb83d44d7da9b398200ef5a279e5886fd25d015b93c812959bed9c4d836",
+  "method": "spgnn",
+  "plan_sha256": "f316f46840fc4408bf62654ec05271285a136aed9ea7261846d1fd5065dab50a",
+  "pool_gate_sha256": "48061d18934e931a7315ba27fcd01418cdec8942f6c46a5820887fed4bb45c54",
+  "selection_basis": "only this unit inner-validation AUROC; frozen tie rule",
+  "status": "inner_selection_locked_no_outer_scores",
+  "unit": "blind_both/seed0/fold4"
+}

@@ -65,6 +65,20 @@ python scripts/rebuild_tables_figures.py
 
 The script reads `results/` and writes LaTeX tables and figures to `generated/`; it performs no training or resampling. The figures use Times New Roman, which must be installed.
 
+## Revision materials (BIB-26-2705)
+
+`revision/outputs/` contains all fold-level results of the additional analyses reported in the revised
+manuscript and Supplementary Material: cross-protocol isolation (M1), matched features (M2), component
+ablations (M3), evidence strata (B3/B4/B4b), non-canonical candidate sites (B1), release-disjoint
+hold-out (B2), flanking windows (B5), expanded tuning of three published methods (ET), runtime and
+size (zero_train), and interpretation analyses (M6). `manifest_sha256.json` lists the SHA-256 of every file.
+`revision/scripts/` contains the scripts that produced them.
+
+Notes: the scripts record how the analyses were run and contain absolute paths of the original environments
+(`/root/autodl-tmp/...`, local Windows paths); edit them before re-running. The release-disjoint analysis (B2)
+is published as aggregate results; its split is defined by the NPInter release in which each pair first appears.
+Third-party records, sequences, pretrained assets and the code of the published methods are not redistributed here.
+
 ## Using the benchmark
 
 Train on `train.tsv`, select configurations, epochs and thresholds on `val.tsv` only, and report results on the test files of both protocols. We recommend reporting a degree-only reference and a seed-site reference alongside any new method, and reading AP on sampled pools as a relative measure rather than an expected experimental hit rate.

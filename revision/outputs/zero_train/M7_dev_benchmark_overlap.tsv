@@ -1,0 +1,6 @@
+level	dev_1912_count	screened_1525_count	overlap_count	pct_of_dev	pct_of_screened
+Pair	1912	1525	1525	79.75941422594143	100.0
+lncRNA_gene	522	454	454	86.97318007662835	100.0
+miRNA_mature	582	535	535	91.92439862542955	100.0
+miRNA_seed_family	457	418	418	91.46608315098469	100.0
+citation_component_with_pmid	1778	1430	1430	80.42744656917885	100.0

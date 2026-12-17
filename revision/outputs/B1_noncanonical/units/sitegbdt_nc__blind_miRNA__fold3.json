@@ -1,0 +1,28 @@
+[
+  {
+    "method": "sitegbdt_nc",
+    "setting": "blind_miRNA",
+    "fold": 3,
+    "ratio": 1,
+    "best_val_auc": 0.6412069183183943,
+    "epochs": 60,
+    "seconds": 3.38,
+    "AUROC": 0.6861705626946186,
+    "AP": 0.7008709479399399,
+    "MCC": 0.2920318247557802,
+    "F1": 0.6335616438356164
+  },
+  {
+    "method": "sitegbdt_nc",
+    "setting": "blind_miRNA",
+    "fold": 3,
+    "ratio": 10,
+    "best_val_auc": 0.6412069183183943,
+    "epochs": 60,
+    "seconds": 3.52,
+    "AUROC": 0.6827344357677418,
+    "AP": 0.2071748206646254,
+    "MCC": 0.1883300536905679,
+    "F1": 0.26353276353276356
+  }
+]

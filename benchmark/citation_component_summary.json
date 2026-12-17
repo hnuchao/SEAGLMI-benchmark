@@ -43,7 +43,7 @@
  },
  "transcript_length_nt": {
   "min": 200,
-  "median": 1452,
+  "median": 1445,
   "max": 91667
  },
  "transcript_selection_rule": "GENCODE v50 transcript tagged Ensembl_canonical; longest transcript if no tag (s02_lnc_ref.py)",

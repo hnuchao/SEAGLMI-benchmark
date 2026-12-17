@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "full_ref",
+    "setting": "blind_miRNA",
+    "fold": 3,
+    "ratio": 1,
+    "best_val_auc": 0.6423747001641207,
+    "epochs_run": 26,
+    "n_params": 185258,
+    "seconds": 232.59,
+    "AUROC": 0.703357308889961,
+    "AP": 0.7170523649740019,
+    "MCC": 0.3227004698173509,
+    "precision": 0.692,
+    "recall": 0.5728476821192053,
+    "F1": 0.6268115942028986
+  },
+  {
+    "variant": "full_ref",
+    "setting": "blind_miRNA",
+    "fold": 3,
+    "ratio": 10,
+    "best_val_auc": 0.6423747001641207,
+    "epochs_run": 26,
+    "n_params": 185258,
+    "seconds": 235.7,
+    "AUROC": 0.6997938977926409,
+    "AP": 0.2207618923310666,
+    "MCC": 0.2171901466610079,
+    "precision": 0.1941638608305275,
+    "recall": 0.5728476821192053,
+    "F1": 0.2900251466890193
+  }
+]

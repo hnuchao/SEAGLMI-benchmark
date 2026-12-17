@@ -1,0 +1,3 @@
+threshold	n_retained_lncRNAs	n_clusters	n_multi_member_clusters	n_lncRNAs_in_multi_clusters	largest_cluster	c50_gene_pairs	c50_pairs_unclustered_at_80	c50_cross_fold_leaks
+50%_id_80%_cov	454	450	2	6	4	7	7	0
+80%_id_80%_cov	454	454	0	0	1	7	7	0

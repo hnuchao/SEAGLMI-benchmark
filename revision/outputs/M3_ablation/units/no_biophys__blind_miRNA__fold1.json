@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "no_biophys",
+    "setting": "blind_miRNA",
+    "fold": 1,
+    "ratio": 1,
+    "best_val_auc": 0.6774872169466765,
+    "epochs_run": 24,
+    "n_params": 185258,
+    "seconds": 37.22,
+    "AUROC": 0.6717209291340442,
+    "AP": 0.6457815165562375,
+    "MCC": 0.2614540064099895,
+    "precision": 0.6746411483253588,
+    "recall": 0.4845360824742268,
+    "F1": 0.564
+  },
+  {
+    "variant": "no_biophys",
+    "setting": "blind_miRNA",
+    "fold": 1,
+    "ratio": 10,
+    "best_val_auc": 0.6774872169466765,
+    "epochs_run": 24,
+    "n_params": 185258,
+    "seconds": 37.66,
+    "AUROC": 0.6821955338269505,
+    "AP": 0.1746136113531019,
+    "MCC": 0.18427942607966524,
+    "precision": 0.18601583113456466,
+    "recall": 0.4845360824742268,
+    "F1": 0.2688274547187798
+  }
+]

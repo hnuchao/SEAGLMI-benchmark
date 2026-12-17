@@ -1,0 +1,11 @@
+{
+  "candidate_id": "lr2_wd1",
+  "candidate_receipt_sha256": "c1ecdcfe4aea5313d48f7bbe3f76826bb033b58ead022f5635f4cd029054c134",
+  "checkpoint_sha256": "7dfc5183fbd9ad7a23a1537928e57286eafccfe1cc3d828dd688b6ae8201dc4b",
+  "method": "hetgat_lmi_v2",
+  "plan_sha256": "f316f46840fc4408bf62654ec05271285a136aed9ea7261846d1fd5065dab50a",
+  "pool_gate_sha256": "48061d18934e931a7315ba27fcd01418cdec8942f6c46a5820887fed4bb45c54",
+  "selection_basis": "only this unit inner validation; frozen grid and tie rule",
+  "status": "inner_selection_locked_no_outer_scores",
+  "unit": "warm/seed0/fold1"
+}

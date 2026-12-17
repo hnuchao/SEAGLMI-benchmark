@@ -1,0 +1,28 @@
+[
+  {
+    "method": "sitegbdt_nc",
+    "setting": "blind_both",
+    "fold": 0,
+    "ratio": 1,
+    "best_val_auc": 0.6708520830309188,
+    "epochs": 85,
+    "seconds": 3.09,
+    "AUROC": 0.663801652892562,
+    "AP": 0.6228556583478911,
+    "MCC": 0.23652006499516298,
+    "F1": 0.625
+  },
+  {
+    "method": "sitegbdt_nc",
+    "setting": "blind_both",
+    "fold": 0,
+    "ratio": 10,
+    "best_val_auc": 0.6708520830309188,
+    "epochs": 85,
+    "seconds": 3.13,
+    "AUROC": 0.6823489128573874,
+    "AP": 0.1720032059199446,
+    "MCC": 0.15948657648201148,
+    "F1": 0.24475524475524477
+  }
+]
